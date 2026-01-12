@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  font-family: Segoe UI, sans-serif;
+}
+body {
+  margin: 0;
+  background: #f1f5f9;
+}
+
+header,
+footer {
+  background: #0f172a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.stats div {
+  flex: 1;
+  background: #e2e8f0;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.task {
+  display: flex;
+  gap: 10px;
+  background: #f8fafc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.task.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+.info {
+  flex: 1;
+}
+.error {
+  color: red;
+}
